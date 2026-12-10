@@ -77,7 +77,7 @@ If this is your first pregnancy you might not start showing until at least week 
 ## Morning sickness
 Nausea and vomiting in early pregnancy is very common. It can happen at any time of day and usually clears up by weeks 16 to 20. It does not put your baby at increased risk.
 Things to try: rest, dry toast or a plain biscuit in the morning, small frequent meals of plain foods, cold foods if smells bother you, and sipping fluids. Ginger and acupressure bands may help.
-A severe form is called hyperemesis gravidarum. Call your midwife, GP or 111 if you cannot keep food or fluids down for 24 hours, have very dark urine or have not peed in 8 hours, feel faint, have tummy pain or a high temperature, or vomit blood.
+A severe form is called hyperemesis gravidarum. Call your midwife, GP or health advice line (111 in the UK) if you cannot keep food or fluids down for 24 hours, have very dark urine or have not peed in 8 hours, feel faint, have tummy pain or a high temperature, or vomit blood.
 
 ## Looking after yourself
 You may feel anxious or stressed at times. Rest as much as you can, eat small healthy meals, and share your worries with your midwife or doctor.
@@ -178,7 +178,7 @@ The last stretch brings big changes. This guide helps you get ready and know whe
 ## What to expect
 From week 28 you will probably feel more uncomfortable and tired. Heartburn, indigestion and backache are common, and your joints and ligaments are looser than usual.
 Ankles, feet and face can puff up, especially when it is hot. This is probably water retention, but get it checked in case it is pre-eclampsia, where you can feel well while your blood pressure rises dangerously high very quickly.
-If you are worried about anything, talk to your midwife or doctor, or call NHS 111.
+If you are worried about anything, talk to your midwife or doctor, or call your local health advice line (NHS 111 in the UK).
 
 ## Vaccines
 The RSV vaccine is recommended at around week 28, and can be given later, right up until labour. It can lower the risk of severe bronchiolitis in your baby’s first 6 months by about 70%.
@@ -320,11 +320,11 @@ Limit tuna to 4 cans or 2 steaks a week, and oily fish to 2 portions a week. The
 
 ## If you have already eaten something on the list
 If you ate a small amount of something you should avoid and you did not get ill, it is unlikely to affect your baby. Talk to your midwife or GP if you are worried.
-Get help from 111 if you feel unwell after eating or drinking something that should be avoided, have vomiting or diarrhoea for more than 48 hours, or have signs of listeriosis or toxoplasmosis.
+Get help from a health advice line (111 in the UK) if you feel unwell after eating or drinking something that should be avoided, have vomiting or diarrhoea for more than 48 hours, or have signs of listeriosis or toxoplasmosis.
 
 ## When to call your midwife
-- You feel unwell after eating something on the avoid list. Call 111
-- Vomiting or diarrhoea for more than 48 hours. Call 111
+- You feel unwell after eating something on the avoid list. Call your GP or health advice line (111 in the UK)
+- Vomiting or diarrhoea for more than 48 hours. Call your GP or health advice line (111 in the UK)
 - You are very tired and may be low in iron. Ask your midwife for a blood test
 
 ## Questions
@@ -565,7 +565,7 @@ Labour is called established when your cervix is about 4 cm open and contraction
 ## When to call
 Call your midwife or maternity unit if you think you are in labour, or if contractions come every 5 minutes or more often. You can also call if you are unsure or worried about anything.
 Call urgently if your waters break, you have vaginal bleeding, your baby moves less, you are under 37 weeks, a contraction lasts longer than 2 minutes, or you have 6 or more contractions in 10 minutes. Do not wait until morning.
-Call 999 if you think your baby is coming now and you have a strong urge to push. If you cannot reach your midwife or unit, call 111.
+Call 112 (999 in the UK) if you think your baby is coming now and you have a strong urge to push. If you cannot reach your midwife or unit, call your local health advice line (111 in the UK).
 
 ## When to call your midwife
 - Contractions every 5 minutes or closer
@@ -1278,7 +1278,7 @@ Put your baby on their back to sleep to lower the risk of SIDS. Sex can wait unt
 Gentle exercise such as walking, stretches and pelvic floor exercises can help your body recover.
 
 ## When to call your midwife
-- Sudden, very heavy bleeding, or you feel faint, dizzy or have a pounding heart. Call 999
+- Sudden, very heavy bleeding, or you feel faint, dizzy or have a pounding heart. Call 112 (999 in the UK)
 - Temperature over 38°C, or bleeding that smells unusual
 - Tummy pain that gets worse, or bleeding that gets heavier or has clots
 - Pain between your vagina and anus that gets worse
@@ -1483,7 +1483,7 @@ You can have sex as soon as you feel ready. There are no rules. But you can get 
 If you do not want to get pregnant, use contraception from 21 days. If you have had a tear or episiotomy, pain during sex is common in the first few months.
 
 ## When to call your midwife
-- Sudden, very heavy bleeding, or you feel faint or dizzy. Call 999
+- Sudden, very heavy bleeding, or you feel faint or dizzy. Call 112 (999 in the UK)
 - Temperature over 38°C, or bleeding that smells unusual
 - Wound or stitches more painful, swollen or leaking pus
 - Feeling low, hopeless or very anxious for more than 2 weeks
@@ -1509,7 +1509,7 @@ Many new parents feel low. This guide covers the difference between baby blues a
 - Baby blues: Tearfulness and mood swings in the first two weeks are common and pass.
 - Postnatal depression: If low mood, anxiety or feeling unable to cope lasts more than two weeks, speak to your midwife, health visitor or GP.
 - Partners too: Partners can also feel low. Help is for them as well.
-- Urgent help: If you have thoughts of harming yourself or your baby, call your GP, 111 or 999 now.
+- Urgent help: If you have thoughts of harming yourself or your baby, call your doctor, or call 112 (999 in the UK) now.
 
 ## What it is
 Postnatal depression is a common mental health condition that can happen after having a baby. It usually gets better with treatment.
@@ -1540,7 +1540,7 @@ Do not use illegal drugs or alcohol to manage your symptoms.
 
 ## When to call your midwife
 - You feel low, hopeless or very anxious for more than 2 weeks. See your GP, midwife or health visitor
-- You have thoughts of harming yourself or your baby. Get urgent help now. Call 999 or Samaritans on 116 123
+- You have thoughts of harming yourself or your baby. Get urgent help now. Call 112 (999 in the UK), or a crisis line such as 116 123
 - You cannot sleep even when your baby sleeps
 
 ## Questions

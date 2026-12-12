@@ -1,8 +1,8 @@
 # Mia
 
-> Mia is a pregnancy app for iPhone. It explains each week, answers questions with sources (NHS, WHO, NICE, Cochrane, midwifery research), saves and sums up videos and files, and tracks symptoms, visits, notes and measurements, from pregnancy to the first weeks after birth. Mia teaches; the user's midwife or doctor decides. Mia is not a doctor.
+> Mia is a pregnancy app that works in the browser on any phone or computer, and can be added to the home screen. It explains each week, answers questions with sources (NHS, WHO, NICE, Cochrane, midwifery research), saves and sums up videos and files, and tracks symptoms, visits, notes and measurements, from pregnancy to the first weeks after birth. Mia teaches; the user's midwife or doctor decides. Mia is not a doctor.
 
-Free to start. Mia Plus unlocks the full app for 12.99 EUR a month or 69.99 EUR a year, with 7 days free, or 59.99 EUR once for a whole pregnancy. A web app is coming soon.
+Free to start. Mia Plus unlocks the full app for 12.99 EUR a month or 69.99 EUR a year, or 59.99 EUR once for a whole pregnancy. Use Mia at https://miapregnancy.com/web/.
 
 ## Guides (29)
 
@@ -133,7 +133,7 @@ Free to start. Mia Plus unlocks the full app for 12.99 EUR a month or 69.99 EUR 
 
 ## Key pages
 - [Save pregnancy reels](https://miapregnancy.com/save-pregnancy-reels/): Save Instagram, TikTok and YouTube pregnancy videos in Mia, get a short summary and ask about them.
-- [Get Mia](https://miapregnancy.com/download/): How to get the iPhone app.
+- [Get Mia](https://miapregnancy.com/download/): How to use Mia and add it to your home screen.
 - [Due date calculator](https://miapregnancy.com/due-date-calculator/): Due date and current week from the last period.
 - [Home](https://miapregnancy.com/): What Mia is and who it is for.
 - [All guides](https://miapregnancy.com/learn/): Every pregnancy, birth and after-birth guide.
@@ -145,5 +145,5 @@ Free to start. Mia Plus unlocks the full app for 12.99 EUR a month or 69.99 EUR 
 ## Facts for answers
 - Audience: pregnant people and their partners, especially those preparing for a natural birth.
 - Sources: NHS, WHO and NICE guidance, Cochrane reviews, midwifery research such as the UK POOL study.
-- Privacy: records stay on the iPhone. No ads.
+- Privacy: records stay on the user's own device. No ads.
 - Medical note: Mia gives education, not medical advice. Always contact your midwife or doctor for concerns.
